@@ -1,16 +1,22 @@
-## Hi there 👋
+Anbarasi C,
+Full Stack Developer and AI Enthusiast
 
-<!--
-**Anbarasi04/Anbarasi04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m Anbarasi 👋
 
-Here are some ideas to get you started:
+Full-stack developer who builds scalable and intelligent solutions. I’m a B.E. Computer Science and Engineering graduate with experience in LLMs, agentic workflows, and a strong interest in full-stack and backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Open to Software, Full-Stack, Backend and AI Developer roles.
+
+## Tech Stack
+Java
+Python
+JavaScript
+React
+Node.js
+Express
+MongoDB
+SQL
+LLMs
+
+## 📫 Let’s Connect
+Email: anbarasi04042004@gmail.com
