@@ -1,4 +1,5 @@
-Anbarasi C,
+## Anbarasi C,
+
 Full Stack Developer and AI Enthusiast
 
 Hi, I’m Anbarasi 👋
