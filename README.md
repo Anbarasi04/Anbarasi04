@@ -9,15 +9,15 @@ Full-stack developer who builds scalable and intelligent solutions. I’m a B.E.
 💼 Open to Software, Full-Stack, Backend and AI Developer roles.
 
 ## Tech Stack
-Java
-Python
-JavaScript
-React
-Node.js
-Express
-MongoDB
-SQL
-LLMs
+Java | 
+Python |
+JavaScript |
+React | 
+Node.js |
+Express |
+MongoDB |
+SQL |
+LLMs 
 
 ## 📫 Let’s Connect
 Email: anbarasi04042004@gmail.com
