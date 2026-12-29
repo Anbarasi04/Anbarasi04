@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="banner.png"
+    alt="Anbarasi - Software Developer and AI Developer"
+    width="100%"
+  />
+</p>
+
 ## Anbarasi C,
 
 Full Stack Developer and AI Enthusiast
